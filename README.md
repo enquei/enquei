@@ -1,4 +1,4 @@
-# Hi, I'm HerK
+# Hi, I'm K
 
 My background is in business and fintech operations, with experience in customer service leadership and operational improvement.
 
