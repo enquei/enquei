@@ -1,12 +1,14 @@
 # Hi, I'm Quỳnh Anh
 
+Enquei is my pen name. You'll see it as the author on everything I publish here.
+
 My background is in business and fintech operations, with experience in customer service leadership and operational improvement.
 
 I'm interested in process improvement, AI-enabled workflows, human-in-the-loop systems, and evidence-informed decision making.
 
 ## Current project
 
-### [Career Evidence Loop](https://github.com/byherk/career-evidence-loop)
+### [Career Evidence Loop](https://github.com/enquei/career-evidence-loop)
 
 > How can we test career possibilities without turning incomplete evidence into labels about who someone is?
 
